@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Delphi
+*.dcu
+*.exe
+*.dll
+*.local
+*.stat
+*.identcache
+*.tvsconfig
+*.dsk
+__history/
+Win32/
+Win64/
+*.res
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.swp
+*~
